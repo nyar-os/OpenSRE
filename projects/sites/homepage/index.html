@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OpenSRE：在本机统一查看云资源、构建与部署的运维工具箱。">
+<title>OpenSRE · 云资源与部署运维</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, "Microsoft YaHei", sans-serif; color: #182234; background: #f7f9fc; }
+  body { margin: 0; }
+  main, footer { width: min(920px, calc(100% - 48px)); margin: auto; }
+  header { padding: clamp(56px, 12vw, 124px) 0 40px; }
+  h1 { font-size: clamp(44px, 10vw, 84px); letter-spacing: -.06em; margin: 0; }
+  h2 { font-size: 1.14rem; margin: 0 0 10px; }
+  p { line-height: 1.75; color: #475569; }
+  header p { max-width: 36rem; font-size: 1.18rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 16px; }
+  article, aside { background: white; border: 1px solid #dce4f0; border-radius: 16px; padding: 24px; }
+  article p { margin: 0; }
+  aside { margin-top: 24px; }
+  a { color: #224c8a; }
+  footer { padding: 32px 0; font-size: .9rem; }
+  pre { overflow: auto; padding: 14px; background: #eff3f9; border-radius: 8px; }
+</style>
+<main>
+  <header>
+    <h1>OpenSRE</h1>
+    <p>在一个本地控制台查看云资源、流水线和部署状态。</p>
+    <a href="#start">开始使用 ↓</a>
+  </header>
+  <section class="grid" aria-label="功能">
+    <article><h2>资源总览</h2><p>查看腾讯云和阿里云的实例、DNS、对象存储等资源。</p></article>
+    <article><h2>CNB 部署</h2><p>查看构建、流水线阶段和日志，并核对目标机的运行版本。</p></article>
+    <article><h2>Cloudflare Pages</h2><p>查看域名、Pages 项目及其部署记录。</p></article>
+  </section>
+  <aside id="start">
+    <h2>启动本地控制台</h2>
+    <p>安装或构建 OpenSRE 后，在终端运行：</p>
+    <pre><code>open-sre gui</code></pre>
+    <p>控制台默认监听本机。Cloudflare 令牌在本地配置；官网不接收云凭证。</p>
+  </aside>
+</main>
+<footer>OpenSRE · <a href="https://github.com/nyar-os/OpenSRE">源代码</a></footer>
+</html>
